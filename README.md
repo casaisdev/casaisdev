@@ -20,7 +20,7 @@ I build and ship smart contracts for **stablecoin and payment infrastructure** a
 
 - **StableGuard** · Engineered a collateralized stablecoin from a core ERC-20 and 8 composable modules: MEV-resistant commit-reveal Dutch-auction liquidations, oracle with fallback feeds, repeg, rate limiter, and timelock, gas-optimized and proven under unit, integration, and invariant suites.
   <br/>→ [Whitepaper](https://github.com/casaisdev/StableGuard/blob/main/StableGuard-Whitepaper.pdf) · [Code](https://github.com/casaisdev/StableGuard)
-- **AutonomiX** · Built payment rails for autonomous AI agents: x402 USDC micropayments that paywall live APIs, plus an ERC-8004 registry with on-chain reputation. Contracts, backend, and frontend, shipped and verified on Base.
+- **AutonomiX** · Built payment rails with on-chain agent identity: x402 USDC micropayments that paywall live APIs, plus an ERC-8004 registry with on-chain reputation. Contracts, backend, and frontend, shipped and verified on Base.
   <br/>→ [Verified contract](https://sepolia.basescan.org/address/0x6633006c0825a55aC8dEEB66a2d1C5D1e9283725) · [Code](https://github.com/casaisdev/AutonomiX) · [Live](https://autonomix.martincasais.com)
 - **MessageVault** · Shipped an ERC-4337 smart-account dApp (EntryPoint v0.7) with Paymaster-sponsored gasless UX, EIP-191 UserOp validation, and The Graph indexing.
   <br/>→ [Verified contract](https://sepolia.etherscan.io/address/0xDB069580321E87f30eA171bf20a45BB18A3E5B09) · [Code](https://github.com/casaisdev/MessageVault) · [Live](https://messagevault.martincasais.com)
