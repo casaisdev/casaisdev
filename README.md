@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://martincasais.com"><img src="https://img.shields.io/badge/Portfolio-martincasais.com-00C9A7?style=flat-square" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/martincasais"><img src="https://img.shields.io/badge/LinkedIn-martincasais-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/martincasais"><img src="https://img.shields.io/badge/X-@martincasais-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://x.com/casaisdev"><img src="https://img.shields.io/badge/X-@casaisdev-111111?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://farcaster.xyz/martincasais.eth"><img src="https://img.shields.io/badge/Farcaster-martincasais.eth-855DCD?style=flat-square" alt="Farcaster" /></a>
 </p>
 
