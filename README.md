@@ -14,7 +14,7 @@
   <a href="mailto:martin@martincasais.com"><img src="https://img.shields.io/badge/Email-martin@martincasais.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-Engineer building across payment infrastructure, smart contract security, and simulation, with 20+ projects shipped. All personal, open source work.
+Engineer building across payment infrastructure, smart contract security, and simulation, with 20+ projects shipped. All personal, open-source work.
 
 Based in Galicia, Spain (CET).
 
